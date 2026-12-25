@@ -1,6 +1,1 @@
-{
-  "name": "theivycuts",
-  "version": "1.0.0",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
-}
+{"name":"the-ivy-cuts","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"start":"node server.js","test":"node test.mjs"}}

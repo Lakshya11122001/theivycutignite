@@ -1,0 +1,5 @@
+{
+  "username": "ivycut",
+  "passwordSource": "IVY_ADMIN_PASSWORD",
+  "sessionSecretSource": "IVY_SESSION_SECRET"
+}

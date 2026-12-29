@@ -1,0 +1,5 @@
+{
+  "port": 3000,
+  "supportEmail": "theivycuts.support@gmail.com",
+  "storage": "json+files"
+}
